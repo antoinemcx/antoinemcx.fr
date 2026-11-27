@@ -14,19 +14,19 @@
     "test:watch": "vitest --watch"
   },
   "dependencies": {
-    "@nuxt/content": "^3.16.1",
+    "@nuxt/content": "^3.17.0",
     "@nuxt/eslint": "^1.17.0",
-    "@nuxt/image": "^2.1.0",
-    "@nuxt/test-utils": "^4.3.2",
-    "@nuxt/ui": "^4.11.2",
-    "@nuxtjs/i18n": "^10.6.0",
-    "eslint": "^10.11.0",
-    "ioredis": "^6.0.0",
-    "motion-v": "^2.4.4",
-    "nuxt": "^4.5.2",
+    "@nuxt/image": "^2.2.1",
+    "@nuxt/test-utils": "^4.4.0",
+    "@nuxt/ui": "^4.13.1",
+    "@nuxtjs/i18n": "^10.7.0",
+    "eslint": "^10.16.0",
+    "ioredis": "^6.1.0",
+    "motion-v": "^2.13.0",
+    "nuxt": "^4.7.0",
     "typescript": "^6.0.3",
-    "vue": "^3.5.43",
-    "vue-router": "^5.3.1"
+    "vue": "^3.5.46",
+    "vue-router": "^5.5.3"
   },
   "devDependencies": {
     "@antfu/eslint-config": "^9.5.1",
@@ -38,6 +38,6 @@
     "@iconify-json/uil": "^1.2.3",
     "@vue/test-utils": "^2.5.1",
     "happy-dom": "^20.14.5",
-    "vitest": "^5.0.2"
+    "vitest": "^5.1.2"
   }
 }
