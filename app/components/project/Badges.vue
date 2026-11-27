@@ -17,7 +17,7 @@ const { t } = useI18n();
         && project.technologies && project.technologies.length > 0)
       || project.isContributor
       || project.github"
-    class="flex flex-col gap-2 mt-4"
+    class="flex flex-col gap-1.5 mt-4"
   >
     <div
       v-if="project.isContributor || (!displayTagsAndTechnos && project.github)"

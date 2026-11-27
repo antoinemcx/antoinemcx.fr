@@ -4,6 +4,7 @@ import type { ProjectsCollectionItem } from "~/types/content";
 const props = defineProps<{
   isLargeCard: boolean;
   project: ProjectsCollectionItem;
+  showDate?: boolean;
 }>();
 
 const { locale, t } = useI18n();
@@ -19,20 +20,30 @@ const projectPath = props.project.path.replace(`/${locale.value}/`, "/");
       cursor-pointer hover:ring-accented transition-all duration-500 h-full"
       :ui="{ body: 'h-full flex flex-col' }"
     >
-      <ProjectHeader :project="project" class="mb-1" />
+      <div class="flex items-center justify-between mb-1">
+        <ProjectHeader :project="project" class="flex-1 min-w-0" />
+        <span
+          v-if="showDate && project.endYear"
+          class="text-[0.938rem] text-muted shrink-0 ml-3"
+        >
+          {{ project.endYear }}
+        </span>
+      </div>
 
       <!-- Description -->
       <p class="text-muted">{{ project.description }}</p>
 
-      <div class="mt-auto">
+      <div class="mt-auto flex items-end justify-end gap-x-2.5">
         <!-- Project data -->
-        <ProjectBadges
-          :project="project"
-          :display-tags-and-technos="isLargeCard"
-        />
+        <div class="flex-1 min-w-0">
+          <ProjectBadges
+            :project="project"
+            :display-tags-and-technos="isLargeCard"
+          />
+        </div>
 
         <!-- View more button -->
-        <div class="w-full flex justify-end items-center">
+        <div class="shrink-0 flex items-center">
           <span
             class="opacity-0 group-hover:opacity-100 group-hover:-translate-x-0.5
             transition-all duration-500"

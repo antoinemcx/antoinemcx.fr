@@ -83,11 +83,26 @@ useSeoMeta({
       <ProjectHeader :project="project" size="lg" />
     </Motion>
 
+    <!-- Date -->
+    <motion.p
+      v-if="project.startYear"
+      :initial="{ y: 15, opacity: 0 }"
+      :animate="{ y: 0, opacity: 1 }"
+      :transition="{ duration: 0.4, ease: 'easeOut', delay: 0.3 }"
+      class="text-muted font-semibold -mb-2"
+    >
+      {{ project.endYear
+        ? project.endYear === project.startYear
+          ? project.endYear
+          : `${project.startYear} - ${project.endYear}`
+        : t('projects.dateSince', { year: project.startYear }) }}
+    </motion.p>
+
     <!-- Links -->
     <Motion
       :initial="{ y: 15, opacity: 0 }"
       :animate="{ y: 0, opacity: 1 }"
-      :transition="{ duration: 0.4, ease: 'easeOut', delay: 0.3 }"
+      :transition="{ duration: 0.4, ease: 'easeOut', delay: 0.35 }"
       as-child
     >
       <ProjectLinks :project="project" />
@@ -97,7 +112,7 @@ useSeoMeta({
     <Motion
       :initial="{ y: 15, opacity: 0 }"
       :animate="{ y: 0, opacity: 1 }"
-      :transition="{ duration: 0.4, ease: 'easeOut', delay: 0.35 }"
+      :transition="{ duration: 0.4, ease: 'easeOut', delay: 0.4 }"
       as-child
     >
       <ProjectBadges

@@ -9,6 +9,7 @@ otherLinks:
   - name: Invite the bot
     link: https://discordapp.com/oauth2/authorize?client_id=793213992910585898&permissions=8&scope=bot
 startYear: 2021
+endYear: 2023
 tags: ["Discord Bot"]
 technologies: ["JavaScript", "Node.js", "MariaDB", "discord-player"]
 status: active

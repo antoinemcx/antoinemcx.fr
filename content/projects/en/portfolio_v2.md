@@ -3,11 +3,10 @@ title: antoinemcx.fr (v1)
 name: antoinemcx.fr (v1)
 description: First version of this website, made with EJS.
 startYear: 2023
-endYear: 2025
+endYear: 2023
 github: https://github.com/antoinemcx/antoinemcx.fr/tree/archive/v1-antoinemcx.fr-ejs
 technologies: ["EJS", "JavaScript", "express", "MariaDB"]
 tags: ["Website", "API"]
-status: archived
 ---
 
 # Story

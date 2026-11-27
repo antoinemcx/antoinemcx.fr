@@ -80,7 +80,6 @@
       "new": "New",
       "soon": "Coming Soon",
       "active": "Active",
-      "archived": "Archived",
       "discontinued": "Discontinued"
     },
     "isContributor": "Contributor",
@@ -89,6 +88,8 @@
     "technologies": "Technologies:",
     "links": "Links:",
     "website": "Website",
+    "dateRange": "{start} - {end}",
+    "dateSince": "Since {year}",
     "backHome": "Back to home",
     "backToProjects": "Back to projects"
   },

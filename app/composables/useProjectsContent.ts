@@ -4,8 +4,12 @@ import type { ProjectsCollectionItem } from "~/types/content";
 
 /**
  * Fetch data from the Nuxt Content projects collection, according to locale.
+ * When fetching all projects, they are sorted in three groups:
+ *   1. Featured projects (isFeatured = true), in file order
+ *   2. Non-featured without endYear (still active), in file order
+ *   3. Non-featured with endYear (completed), sorted by endYear descending
  *
- * @param featuredOnly - If true, only fetch featured projects
+ * @param featuredOnly If true, only fetch featured projects
  * @returns AsyncData containing an array of ProjectsCollectionItem if success
  */
 export function useProjectsContent(
@@ -25,7 +29,25 @@ export function useProjectsContent(
       query.where("isFeatured", "=", true);
     }
 
-    return await query.all() as ProjectsCollectionItem[];
+    const data = await query.all() as ProjectsCollectionItem[];
+
+    if (featuredOnly)
+      return data;
+
+    /* Sort by featured, no endYear or endYear desc */
+    return [...data].sort((a, b) => {
+      if (a.isFeatured !== b.isFeatured) {
+        return Number(b.isFeatured) - Number(a.isFeatured);
+      }
+
+      if (a.isFeatured)
+        return 0;
+      if (!!a.endYear !== !!b.endYear)
+        return a.endYear ? 1 : -1;
+      if (!a.endYear)
+        return 0;
+      return Number(b.endYear) - Number(a.endYear);
+    });
   }, {
     watch: [locale], // re-fetch when locale changes
   });

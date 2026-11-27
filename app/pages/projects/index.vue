@@ -158,6 +158,7 @@ function toggleTag(tag: string) {
           <ProjectCard
             :project="project"
             is-large-card
+            show-date
           />
         </motion.div>
       </AnimatePresence>
@@ -190,6 +191,7 @@ function toggleTag(tag: string) {
             <ProjectCard
               :project="project"
               is-large-card
+              show-date
             />
           </motion.div>
         </AnimatePresence>
