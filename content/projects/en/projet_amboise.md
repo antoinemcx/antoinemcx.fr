@@ -21,7 +21,7 @@ I myself developed this website, which was used to present the project and the g
 
 ## Game Trailer
 
-<div style="position:relative;width:100%;padding-bottom:56.25%;height:0;overflow:hidden;">
+<div style="position:relative;width:95%;padding-bottom:56.25%;height:0;overflow:hidden;margin:0 auto;border-radius: calc(var(--ui-radius) * 1.5)">
     <iframe 
         src="https://www.youtube.com/embed/d47dTzbg6wQ" 
         title="YouTube video player" 
@@ -35,4 +35,4 @@ I myself developed this website, which was used to present the project and the g
 ## Website I developed
 
 Please note that the project was intended only for French 🥖 students.  
-![Website Overview](/projects/projet_amboise/overview.png)
+![Website Overview](/projects/projet_amboise/overview.png){zoom="false"}

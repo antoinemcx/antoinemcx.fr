@@ -1,35 +1,25 @@
 <script setup lang="ts">
-import { joinURL, withLeadingSlash, withTrailingSlash } from "ufo";
-import ImageComponent from "#build/mdc-image-component.mjs";
-
-import { computed, useRuntimeConfig } from "#imports";
+import UProseImg from "@nuxt/ui/runtime/components/prose/Img.vue";
 
 const props = defineProps({
   src: { type: String, default: "" },
   alt: { type: String, default: "" },
   width: { type: [String, Number], default: undefined },
   height: { type: [String, Number], default: undefined },
+  zoom: { type: [Boolean, String], default: true },
 });
 
-const refinedSrc = computed(() => {
-  if (props.src?.startsWith("/") && !props.src.startsWith("//")) {
-    const _base = withLeadingSlash(withTrailingSlash(useRuntimeConfig().app.baseURL));
-    if (_base !== "/" && !props.src.startsWith(_base)) {
-      return joinURL(_base, props.src);
-    }
-  }
-  return props.src;
-});
+const isZoom = computed(() => props.zoom !== false && props.zoom !== "false");
 </script>
 
 <template>
-  <component
-    :is="ImageComponent"
-    :src="refinedSrc"
-    :alt="props.alt"
-    :width="props.width"
-    :height="props.height"
-    class="rounded-md my-2 shadow-sm"
+  <UProseImg
+    :src="src"
+    :alt="alt"
+    :width="width"
+    :height="height"
+    :zoom="isZoom"
+    class="my-2 shadow-sm"
     placeholder
   />
 </template>

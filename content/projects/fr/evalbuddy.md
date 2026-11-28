@@ -37,5 +37,5 @@ Motivé par l'idée de participer à un nouveau projet lié à l'éducation, j'a
 J'ai particulièrement travaillé sur l'amélioration de **l'expérience utilisateur** globale, ainsi que sur la flexibilisation du dataset afin de faciliter son intégration dans l'application.
 
 <a href="https://github.com/users/RemiSaurel/projects/4/views/1" alt="Board agile" target="_blank" style="width: 100%;">
-  <img src="/projects/evalbuddy/board.png" alt="Aperçu du board agile" style="width: 100%;">
+  <img src="/projects/evalbuddy/board.png" alt="Aperçu du board agile" zoom="false" style="width: 100%;">
 </a>

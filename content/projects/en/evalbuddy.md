@@ -37,5 +37,5 @@ Eager to participate in a new project related to education, I decided to contrib
 I particularly worked on improving the overall **user experience**, as well as making the dataset more flexible to feed into the application.
 
 <a href="https://github.com/users/RemiSaurel/projects/4/views/1" alt="Board agile" target="_blank" style="width: 100%;">
-  <img src="/projects/evalbuddy/board.png" alt="Aperçu du board agile" style="width: 100%;">
+  <img src="/projects/evalbuddy/board.png" alt="Agile board overview" zoom="false" style="width: 100%;">
 </a>

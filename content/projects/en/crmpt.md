@@ -22,4 +22,4 @@ I'm presenting it here in my portfolio because the site I coded still gave me go
 
 # Overview
   
-![Overview](/projects/crmpt/en_overview.png)
+![Overview](/projects/crmpt/en_overview.png){zoom="false"}

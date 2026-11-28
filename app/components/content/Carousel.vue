@@ -1,4 +1,6 @@
 <script setup lang="ts">
+import UProseImg from "@nuxt/ui/runtime/components/prose/Img.vue";
+
 defineProps<{
   imageLinks: string[];
 }>();
@@ -19,17 +21,19 @@ defineProps<{
       }"
       class="max-w-[85%] mx-auto"
     >
-      <NuxtImg :src="item" width="auto" height="450" class="rounded-md" />
+      <div class="flex justify-center w-full">
+        <UProseImg :src="item" alt="" :height="450" class="rounded-md" />
+      </div>
     </UCarousel>
   </div>
 
-  <!-- Immediate image if not -->
-  <NuxtImg
+  <!-- Single image -->
+  <UProseImg
     v-else
-    :src="imageLinks[0]"
-    width="auto"
-    height="450"
-    class="rounded-md mx-auto"
+    :src="imageLinks[0]!"
+    alt=""
+    :height="450"
+    class="rounded-md"
     placeholder
   />
 </template>

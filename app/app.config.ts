@@ -4,6 +4,15 @@ export default defineAppConfig({
       primary: "blue",
       neutral: "slate",
     },
+    prose: {
+      img: {
+        variants: {
+          width: {
+            false: "w-auto max-w-[95%] mx-auto block",
+          },
+        },
+      },
+    },
     button: {
       slots: {
         base: "cursor-pointer",

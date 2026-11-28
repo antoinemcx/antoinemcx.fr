@@ -22,4 +22,4 @@ Je le présente ici dans mon portfolio car le site que j'ai codé m'a permis de 
 
 # Aperçu
 
-![Aperçu](/projects/crmpt/fr_overview.png)
+![Aperçu](/projects/crmpt/fr_overview.png){zoom="false"}

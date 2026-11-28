@@ -21,7 +21,7 @@ J'ai pour ma part développé ce site internet qui servait à présenter le proj
 
 ## Trailer du jeu
 
-<div style="position:relative;width:100%;padding-bottom:56.25%;height:0;overflow:hidden;">
+<div style="position:relative;width:95%;padding-bottom:56.25%;height:0;overflow:hidden;margin:0 auto;border-radius: calc(var(--ui-radius) * 1.5)">
     <iframe 
         src="https://www.youtube.com/embed/d47dTzbg6wQ" 
         title="YouTube video player" 
@@ -34,4 +34,4 @@ J'ai pour ma part développé ce site internet qui servait à présenter le proj
 
 ## Site web que j'ai développé
 
-![Aperçu du site](/projects/projet_amboise/overview.png)
+![Aperçu du site](/projects/projet_amboise/overview.png){zoom="false"}
